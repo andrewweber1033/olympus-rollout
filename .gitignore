@@ -1,0 +1,10 @@
+.env
+.env.*
+*.key
+*.pem
+*.kubeconfig
+kubeconfig*
+secrets/
+backups/
+logs/
+artifacts/
