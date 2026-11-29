@@ -1,0 +1,46 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: olympus-asset-backup-health
+  namespace: monitoring
+  labels:
+    release: monitoring
+spec:
+  groups:
+    - name: olympus.assets.health
+      rules:
+        - alert: OlympusAssetBackupFailed
+          expr: olympus_asset_backup_last_exit_code > 0
+          for: 5m
+          labels:
+            severity: warning
+          annotations:
+            summary: Automated AI asset backup failed
+        - alert: OlympusAssetBackupNeverSucceeded
+          expr: olympus_asset_backup_last_success_timestamp_seconds == 0
+          for: 30m
+          labels:
+            severity: warning
+          annotations:
+            summary: No successful automated asset backup recorded
+        - alert: OlympusAssetBackupTimerDisabled
+          expr: olympus_asset_backup_timer_active == 0
+          for: 5m
+          labels:
+            severity: warning
+          annotations:
+            summary: AI asset backup schedule disabled
+        - alert: OlympusAssetBackupOverdue
+          expr: olympus_asset_backup_last_success_timestamp_seconds > 0 and time() - olympus_asset_backup_last_success_timestamp_seconds > 691200
+          for: 10m
+          labels:
+            severity: warning
+          annotations:
+            summary: AI asset backup more than eight days old
+        - alert: OlympusAssetBackupMetricsMissing
+          expr: absent(olympus_asset_backup_metrics_timestamp_seconds) or time() - olympus_asset_backup_metrics_timestamp_seconds > 300
+          for: 5m
+          labels:
+            severity: warning
+          annotations:
+            summary: AI asset backup telemetry missing or stale
