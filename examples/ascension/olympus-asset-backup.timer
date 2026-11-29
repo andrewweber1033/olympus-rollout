@@ -1,0 +1,10 @@
+[Unit]
+Description=OLYMPUS weekly encrypted asset backup
+
+[Timer]
+OnCalendar=Sun *-*-* 02:30:00
+RandomizedDelaySec=300
+Persistent=false
+
+[Install]
+WantedBy=timers.target
