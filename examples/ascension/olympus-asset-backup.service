@@ -1,0 +1,13 @@
+[Unit]
+Description=OLYMPUS encrypted AI asset protection
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/olympus-asset-backup
+Nice=15
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+TimeoutStartSec=4h
+UMask=0077
