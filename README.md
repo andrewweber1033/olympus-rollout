@@ -4,8 +4,10 @@ OLYMPUS is a private, multi-cluster home lab for distributed AI, task execution,
 
 ## Current evidence
 
-- Five physical hosts monitored and four nodes on the primary Kubernetes cluster.
-- Twelve directed pod-network checks passed.
+- Five physical hosts monitored and five Ready nodes on the primary Kubernetes cluster (latest reported validation, November 29, 2026).
+- Twenty of twenty directed pod-network checks passed, covering all ordered pairs of five nodes (5 × 4).
+- Cluster DNS validation: 5/5 passed; Prometheus monitoring targets: 59/59 healthy (latest reported results).
+- Distributed worker execution: 3/3 passed.
 - Controlled read-only task handoff between two separate Kubernetes clusters passed.
 - Isolated model endpoint fallback and recovery passed. Production model failover remains unverified.
 
