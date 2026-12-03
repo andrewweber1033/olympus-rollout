@@ -1,0 +1,24 @@
+{
+  "project": "OLYMPUS",
+  "scope": "Next execution package and documented ASCENSION recovery gates. Expanded roadmap import pending.",
+  "priority_order": ["P0", "P1", "P2"],
+  "tasks": [
+    {"id":"OLY-001","priority":"P0","title":"Install persistent dispatcher on ATHENA","requires":[]},
+    {"id":"OLY-002","priority":"P0","title":"Import and deduplicate expanded roadmap","requires":[]},
+    {"id":"OLY-003","priority":"P0","title":"Validate stable IDs, priority and dependency graph for imported tasks","requires":["OLY-002"]},
+    {"id":"OLY-004","priority":"P0","title":"Register and test all four eligible local AI helpers","requires":["OLY-001"]},
+    {"id":"OLY-005","priority":"P0","title":"Verify CPU, RAM, GPU and production-service limits under load","requires":["OLY-004"]},
+    {"id":"OLY-006","priority":"P0","title":"Enable automatic selection for dependency-ready read-only tasks","requires":["OLY-003","OLY-005"]},
+    {"id":"OLY-007","priority":"P0","title":"Verify isolated version-matched etcd restore","requires":[]},
+    {"id":"OLY-008","priority":"P0","title":"Verify full application and historical monitoring restoration","requires":[]},
+    {"id":"OLY-009","priority":"P0","title":"Verify controlled production inference failover and failback","requires":["OLY-005"]},
+    {"id":"OLY-010","priority":"P1","title":"Verify restricted backup receiver, safe retention, missed-job and failure alerts","requires":[]},
+    {"id":"OLY-011","priority":"P1","title":"Verify Flux reconciliation and rollback in reviewed deployment scope","requires":["OLY-007","OLY-008"]},
+    {"id":"OLY-012","priority":"P1","title":"Publish per-computer dispatch progress in Grafana","requires":["OLY-004","OLY-006"]},
+    {"id":"OLY-013","priority":"P1","title":"Start MDM staging with test devices","requires":[]},
+    {"id":"OLY-014","priority":"P1","title":"Start storage staging with isolated test data","requires":[]},
+    {"id":"OLY-015","priority":"P1","title":"Start isolated media restore and validate access from ATHENA","requires":[]},
+    {"id":"OLY-016","priority":"P1","title":"Schedule daily project reports using task and attempt history","requires":["OLY-006"]},
+    {"id":"OLY-017","priority":"P0","title":"Record recovery and failover certification evidence and residual outage scope","requires":["OLY-007","OLY-008","OLY-009","OLY-010","OLY-011","OLY-015"]}
+  ]
+}
