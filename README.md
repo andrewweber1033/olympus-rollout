@@ -1,12 +1,8 @@
-# Project OLYMPUS
+![Project OLYMPUS. Intelligent Private Cloud & Autonomous IT Operations Platform. Five computing nodes, three OS families, one primary administrator.](docs/images/olympus-portfolio.png)
 
 **Intelligent Private Cloud & Autonomous IT Operations Platform**
 
 OLYMPUS is an enterprise-inspired private platform for application hosting, local AI, engineering automation, and IT operations. One administrator coordinates five nodes across Windows, Linux, and macOS.
-
-| Computing nodes | OS families | Primary administrators |
-| :---: | :---: | :---: |
-| **5** | **3** | **1** |
 
 [Platform architecture](docs/architecture.md) · [Engineering evidence](docs/engineering-evidence.md) · [Release roadmap](docs/roadmap.md) · [Sanitized examples](examples/ascension)
 
