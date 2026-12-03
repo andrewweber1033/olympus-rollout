@@ -1,32 +1,35 @@
 # OLYMPUS
 
-OLYMPUS is a private, multi-cluster home lab for distributed AI, task execution, monitoring, and media continuity.
+OLYMPUS is a distributed home-lab platform for local AI, engineering task execution, observability, and recovery. This public repository contains reviewed documentation and sanitized examples.
 
-## Current checkpoint — November 29, 2026
+## Project and Cluster Health
 
-**ASCENSION: core platform operational; advanced integration ongoing.**
+![Sanitized reconstruction of OLYMPUS Mission Control, showing the cluster map, worker cards, separate release gauges, and progress table](docs/images/dashboard.png)
 
-- Five physical hosts monitored and five Ready nodes on the primary Kubernetes cluster.
-- Twenty of twenty directed pod-network checks passed; DNS 5/5; Prometheus targets 59/59 healthy.
-- Distributed worker execution 3/3 passed; controlled read-only task handoff between two clusters passed.
-- Isolated model endpoint fallback and recovery passed. Production model failover remains unverified.
-- Automated encrypted database, infrastructure and AI asset replication to HERMES operational. First automated asset archive: 8.20 GiB, remote SHA256 passed in 12m15s total.
-- Recovery tests: three archives, 38 internal checksums, 148 SQLite tables, exact Git bundle restoration. Offline recovery key custody confirmed.
-- Agent 13 read-only career intelligence and review dashboard operational; human approval required for applications.
-- Creative studio baseline installed, including ComfyUI and SDXL. GPU generation acceptance pending.
+*Portfolio illustration reconstructed from the live dashboard layout on December 3, 2026. Progress figures are a dated snapshot. Worker identifiers, live jobs, endpoints, and private operational data are omitted.*
 
-See the [full ASCENSION checkpoint](docs/checkpoints/2026-11-29-ascension.md) and [sanitized asset backup definitions](examples/ascension/).
+## Verified checkpoint
 
-## Repository scope
+| Measure | December 3, 2026 |
+| --- | --- |
+| Original rollout progress | 45.83% |
+| Original production milestone acceptance | 41.67% (5 of 12) |
+| Release 1.1 engineering completion | 15.79% (3 of 19 in its independent scope) |
+| Tracked verification batch | 30 of 30 passed |
+| Release 2.0-A | Gated on verified 1.1 acceptance |
+| Finish estimate | Insufficient comparable delivery and remaining-effort evidence |
 
-Keep reviewed deployment definitions, sanitized runbooks, and acceptance criteria here. Store credentials, host addresses, private inventories, raw logs, backup data, and media metadata outside Git. Public examples are not a complete production configuration.
+- **Cluster and workers:** Five Kubernetes nodes were Ready. The engineering dispatcher assigns eligible work and records job outcomes. Routine checks and worker drafts do not earn production acceptance credit.
+- **Monitoring recovery:** Isolated Loki replay matched a historical sample of 3,028 entries. Prometheus replay matched results for 59 targets in both the historical and active write-ahead log checks. Production monitoring remained available during the test.
+- **Shared engineering intelligence:** ChatGPT and Codex independently retrieved the same approved handoff and its result from a private repository. The handoff was reference-only and did not grant production authorization.
+- **Workload governance:** The central scheduler registered 180 discovered tasks. Configured Codex review opportunities fell from 204 to 4 per day after deterministic checks replaced duplicate polling. Token savings were not measured.
 
-## Remaining rollout gates
+## Release gates
 
-1. Harden backup transport, retention, scheduling and alerting.
-2. Verify isolated etcd and full application restoration; protect historical monitoring data.
-3. Connect Flux with a scoped read-only deployment credential and verify reconciliation and rollback.
-4. Verify production AI failover, protected GPU generation and media continuity.
-5. Complete creative software, peripheral integration, notification delivery and remote portability tests.
+Release 1.1 focuses on testing, documenting, and accepting existing work. Independent offsite recovery and production inference failover are still open. An isolated fallback drill passed, but it does not certify production failover.
 
-ATHENA remains a single control-plane dependency. No claim of full high availability or disaster recovery certification.
+The full ORACLE intelligence platform and DAEDALUS application development environment are queued behind verified 1.1 acceptance.
+
+## Historical evidence and repository scope
+
+See the [November 29 ASCENSION checkpoint](https://github.com/andrewweber1033/olympus-rollout/blob/main/docs/checkpoints/2026-11-29-ascension.md) and [sanitized backup examples](https://github.com/andrewweber1033/olympus-rollout/tree/main/examples/ascension). The public examples document selected techniques and acceptance checks. They are not a complete production configuration.
