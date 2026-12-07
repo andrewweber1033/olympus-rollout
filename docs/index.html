@@ -15,6 +15,7 @@
 <h1 id="title">Project OLYMPUS</h1>
 <p>Intelligent Private Cloud &amp; Autonomous IT Operations Platform</p>
 <dl class="stats"><div><dt>Computing nodes</dt><dd>5</dd></div><div><dt>OS families</dt><dd>3</dd></div><div><dt>Primary administrator</dt><dd>1</dd></div></dl>
+<p>Release 1.1 complete · Release 2.0 underway</p>
 </section>
 <section id="architecture" aria-labelledby="architecture-heading">
 <h2 id="architecture-heading">Platform architecture</h2>
@@ -29,26 +30,35 @@
 <div class="grid services">
 <article><h3>PANTHEON</h3><p>Monitoring and operational reporting</p></article>
 <article><h3>AEGIS</h3><p>Defensive security and device management</p></article>
-<article><h3>HELIOS</h3><p>Planned service desk, triage, and escalation</p></article>
+<article><h3>HELIOS</h3><p>Private GLPI service desk foundation. AI triage, routine resolution, and escalation are planned.</p></article>
 <article><h3>Shared Engineering Intelligence</h3><p>Validated findings and reusable engineering knowledge</p></article>
 </div>
 </section>
 <section id="evidence" aria-labelledby="evidence-heading">
 <h2 id="evidence-heading">Engineering evidence</h2>
-<p>December 3, 2026 checkpoint</p>
+<p>Verified checkpoint <time datetime="2026-12-07T15:35:15Z">December 7, 2026, 10:35:15 AM EST</time>.</p>
 <div class="grid evidence">
-<article><h3>Cluster readiness</h3><p>Five Kubernetes nodes were Ready at the checkpoint.</p></article>
-<article><h3>Monitoring recovery</h3><p>Isolated Loki history and Prometheus write-ahead-log replay passed validation.</p></article>
-<article><h3>Local execution</h3><p>Herdr Core completed a deterministic job in an isolated ATHENA pilot.</p></article>
+<article><h3>Accepted milestones</h3><p>Release 1.1 <strong>18/18 (100%)</strong>. Release 2.0 <strong>1/13 (7.69%)</strong>, including Release 2.0-A <strong>1/8 (12.50%)</strong>. Overall <strong>19/31 (61.29%)</strong>.</p></article>
+<article><h3>Administration and recovery</h3><p><strong>20/20</strong> directed administration routes passed. One controlled, signed-in AI failover canary restored the production provider in <strong>13.6 seconds</strong>.</p></article>
+<article><h3>Endpoint delivery</h3><p><strong>5/5</strong> hosts report scheduled inventory. The tracked native batch includes <strong>13</strong> independently verified installations. GLPI holds five managed assets.</p></article>
 </div>
-<figure><img src="images/dashboard.png" alt="Sanitized Mission Control illustration with a cluster map and release progress gauges" loading="lazy"><figcaption>Sanitized Mission Control illustration. Values are a historical snapshot.</figcaption></figure>
+<h3>Engineering timeline</h3>
+<ol>
+<li><time datetime="2026-11-29">November 29</time> · Initial foundation evidence recorded in the <a href="https://github.com/andrewweber1033/olympus-rollout/blob/main/docs/checkpoints/2026-11-29-ascension.md">ASCENSION checkpoint</a>.</li>
+<li><time datetime="2026-12-03">December 3</time> · Isolated observability recovery and deterministic execution verified.</li>
+<li><time datetime="2026-12-07">December 7</time> · Release 1.1 closed. Host-first Release 2.0 deployment and endpoint integration advanced.</li>
+</ol>
+<p><a href="https://github.com/andrewweber1033/olympus-rollout/blob/main/docs/checkpoints/2026-12-07-release-2.0.md">Read the December 7 checkpoint and its test boundaries</a>.</p>
+<figure><img src="images/dashboard.png" alt="Sanitized December 3 Mission Control illustration with a cluster map and historical release gauges" loading="lazy"><figcaption>December 3, 2026 historical illustration. Current results appear above.</figcaption></figure>
 </section>
 <section id="roadmap" aria-labelledby="roadmap-heading">
 <h2 id="roadmap-heading">Release roadmap</h2>
 <div class="grid roadmap">
-<article><h3>Release 1.1</h3><p>Foundation and production acceptance. Offsite recovery and production inference failover remain open.</p></article>
-<article><h3>Release 2.0-A</h3><p>Distributed engineering, endpoint management, and service operations. Depends on 1.1 acceptance and scope approval.</p></article>
+<article><h3>Operational and tested</h3><p>Private inference, GitOps, and centralized observability are operational. GLPI startup, synthetic ticket deduplication, and defensive lab correlation passed defined checks.</p></article>
+<article><h3>Release 2.0 underway</h3><p>Endpoint inventory and host-first packages are progressing. Production ticket routing, wider knowledge access, and the isolated ARGUS guest remain open.</p></article>
+<article><h3>Planned</h3><p>HELIOS will add scoped AI support tiers, evidence-based remediation, and escalation. An isolated lab will benchmark workflows against fictional enterprise cases after the foundations are accepted.</p></article>
 </div>
+<p><a href="https://github.com/andrewweber1033/olympus-rollout/blob/main/docs/roadmap.md">Read the roadmap and implementation gates</a>.</p>
 </section>
 </main>
 <footer><a href="https://github.com/andrewweber1033/olympus-rollout#readme">Read the engineering documentation on GitHub</a></footer>

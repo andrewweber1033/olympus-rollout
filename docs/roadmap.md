@@ -2,9 +2,20 @@
 
 | Release or workstream | Focus | Status |
 | --- | --- | --- |
-| **1.1** | Foundational stability, engineering readiness, controlled recovery, and production acceptance | In progress. Independent offsite recovery and production inference failover remain open. |
-| **2.0-A** | Distributed engineering, advanced security operations, endpoint and service management, and continuous optimization | Gated on Release 1.1 acceptance and scope approval. |
-| **HELIOS** | Service desk, incident triage, and authorized remediation | Planned. Intake, assignment, escalation, and evidence handling require validation. |
+| **1.1** | Foundational stability, engineering readiness, controlled recovery, and production acceptance | Closed December 7, 2026. All 18 in-scope milestones accepted. |
+| **2.0** | Distributed engineering, endpoint and service management, defensive operations, and approved application delivery | Underway. 1 of 13 milestones accepted at the December 7 checkpoint. |
+| **2.0-A** | Endpoint management, IT service management, deployment, and reporting | Underway. 1 of 8 milestones accepted within Release 2.0. |
+| **HELIOS** | Service desk, incident triage, and authorized remediation | GLPI foundation operational. Autonomous service management is planned after its foundations pass acceptance. |
 | **Herdr Core** | Persistent execution and agent sessions | Isolated pilot passed. Cross-host recovery and scheduler integration remain open. |
 
 Delivery planning tracks engineering effort, critical path, and elapsed duration independently. Release milestones earn credit when their acceptance evidence is verified.
+
+## HELIOS autonomous service desk
+
+Planned Tier 1, Tier 2, and Tier 3 roles will classify and route tickets, retrieve authorized knowledge, collect approved endpoint diagnostics, and propose or execute authorized routine resolutions. The planned lifecycle includes SLA tracking, escalation, incident correlation, problem and change management, customer communication, and independent resolution verification. Human authorization gates apply to privileged actions and production changes. Reviewed outcomes feed runbook, routing, and model improvements.
+
+The planned enterprise simulation laboratory will use fictional banking, diagnostics, and pharmaceutical organizations and datasets. Isolated drills will cover ticket surges, critical outages, security incidents, escalation failures, SLA breaches, workload balancing, and disaster recovery. Benchmarking will compare deterministic, single-agent, and multi-agent workflows against the same synthetic cases. Production and simulation metrics will remain separate.
+
+## Final network stage
+
+VLAN implementation and disruptive network changes follow the applicable non-networking acceptance gates and separate authorization.
