@@ -38,4 +38,8 @@ All four desktop workers acknowledged four inferred contact events. Acknowledgme
 
 ## December 17 · Operational chat
 
-Release 2.1 is active. 20 of 54 working checks passed (37.04%). Signed-in chat tests verified live read-only reporting, follow-up questions, conversation persistence and memory recall after opening a new chat. The fallback route passed. Native function calling and visible door alerts remain open. During the first test the model printed an internal tool request. The corrected route runs a fixed read-only collector and formats timestamped evidence. An isolated service rehearsal verified bounded recovery, refusal after a checksum mismatch and a retry cooldown. No production failure was induced.
+At the chat checkpoint, 20 of 54 working checks had passed (37.04%). Signed-in chat tests verified live read-only reporting, follow-up questions, conversation persistence and memory recall after opening a new chat. The fallback route passed. Native function calling and visible door alerts remain open. During the first test the model printed an internal tool request. The corrected route runs a fixed read-only collector and formats timestamped evidence. An isolated service rehearsal verified bounded recovery, refusal after a checksum mismatch and a retry cooldown. No production failure was induced.
+
+## December 17 · Endpoint and inference verification
+
+Release 2.1 is active. 22 of 54 working checks passed (40.74%). Four hosts passed independent signed endpoint policy checks. Compact inference improved from 9.78 to 21.58 median tokens per second across eight controlled generations at unchanged reported model size. Independent checks compared effective preferences against signed policies and recovery copies. Recovery work remains open pending a restore test of the infrastructure archive.
