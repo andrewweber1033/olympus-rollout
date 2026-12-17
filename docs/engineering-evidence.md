@@ -55,3 +55,7 @@ Release 2.1 is active. 24 of 54 working checks passed (44.44%). Independent veri
 ## December 17 · Defensive integration review
 
 A supply-chain review blocked an unverified third-party service. The alternative uses filtered read-only summaries, with no credentials or live command execution exposed to the model. A local benchmark covered 16 synthetic cases. The revised prompt missed one finding and produced one false positive, so it stayed out of production. Independent scoring confirmed the result. These tests do not establish production detection accuracy or additional release credit.
+
+## December 17 · Automated correction and rollback
+
+Release 2.1 reached 26/54 (48.15%). A second computer checked the timer catalog before correction, after correction, after rollback and after reapplication. The two original digests matched and the two corrected digests matched. Five authenticated chat routes retrieved the previously missing entry. Scheduled job success alone earns no release credit.
