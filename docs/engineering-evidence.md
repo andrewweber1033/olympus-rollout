@@ -51,3 +51,7 @@ The restore checkpoint reached 23 of 54 working checks (42.59%). Isolated restor
 ## December 17 · Security correlation and service monitoring
 
 Release 2.1 is active. 24 of 54 working checks passed (44.44%). Independent verification matched 331 native security events across four computers to the alert index and incident records. All 13 alert batches matched. An isolated HTTP service returned errors while its process stayed alive. The monitor detected the failure and the test incident closed after two valid responses. Private mobile notification delivery still requires device verification.
+
+## December 17 · Defensive integration review
+
+A supply-chain review blocked an unverified third-party service. The alternative uses filtered read-only summaries, with no credentials or live command execution exposed to the model. A local benchmark covered 16 synthetic cases. The revised prompt missed one finding and produced one false positive, so it stayed out of production. Independent scoring confirmed the result. These tests do not establish production detection accuracy or additional release credit.
