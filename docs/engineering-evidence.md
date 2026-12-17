@@ -71,3 +71,9 @@ An independent evaluator scored three local model routes. Native function calls 
 31 of 54 working checks passed (57.41%). Four fresh log markers matched independent readback after the collector restarted. An operational warning and its recovery reached the notification server. Two independent computers verified monitoring continuity and duplicate reduction. The dispatcher resumed two Mac assignments once each after an isolated worker termination. A separate production retry finished its dependent alert check.
 
 The original supervised Linux maintenance batch passed version and service checks. The subsequent rescan surfaced a new desktop update batch, which remains separate from the completed transaction.
+
+## Continuous execution and critical alerts
+
+Release 2.1 carries two operating policies into future releases. Independent work proceeds within resource and approval limits, with bounded retries and persistent recovery. A successful worker run does not grant acceptance.
+
+Managed notifications are reserved for urgent incidents and door openings. Routine results remain available in reconciliation history. Isolated tests covered duplicate and cascading events, scoped maintenance, distinct physical events, escalation and mobile authorization. Live device receipt requires separate evidence.
