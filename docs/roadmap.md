@@ -3,8 +3,8 @@
 | Release or workstream | Focus | Status |
 | --- | --- | --- |
 | **1.1** | Foundational stability, engineering readiness, controlled recovery, and production acceptance | Closed December 7, 2026. All 18 in-scope milestones accepted. |
-| **2.0** | Distributed engineering, endpoint and service management, defensive operations, and approved application delivery | Underway. 1 of 13 milestones accepted at the December 7 checkpoint. |
-| **2.0-A** | Endpoint management, IT service management, deployment, and reporting | Underway. 1 of 8 milestones accepted within Release 2.0. |
+| **2.0** | Distributed engineering, endpoint and service management, defensive operations, and approved application delivery | 12/13 operational (92.31%) and 8/13 original (61.54%). Final network implementation remains open. |
+| **2.0-A** | Endpoint management, IT service management, deployment, and reporting | 8/8 operational and 4/8 original. Included in Release 2.0. |
 | **HELIOS** | Service desk, incident triage, and authorized remediation | GLPI foundation operational. Autonomous service management is planned after its foundations pass acceptance. |
 | **Herdr Core** | Persistent execution and agent sessions | Isolated pilot passed. Cross-host recovery and scheduler integration remain open. |
 
@@ -19,3 +19,5 @@ The planned enterprise simulation laboratory will use fictional banking, diagnos
 ## Final network stage
 
 VLAN implementation and disruptive network changes follow the applicable non-networking acceptance gates and separate authorization.
+
+[December 16 acceptance register](checkpoints/2026-12-16-release-2.0.md) · Original roadmap 26/31 (83.87%). Production validation remains open for the 37 guest cases.

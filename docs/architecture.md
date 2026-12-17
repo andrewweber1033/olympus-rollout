@@ -11,14 +11,15 @@ flowchart TB
     H["HELIOS · GLPI foundation and planned AI service desk"]
     I["Shared Engineering Intelligence"]
     Q["Distributed engineering · Queue, local AI and automation"]
-    T["TITAN · GPU and media"]
+    T["TITAN · offline"]
     L["HERMES · Linux"]
     M["APOLLO · Apple and ARM64"]
     F["ATLAS · Mobile and failover"]
     U["Private apps, media, smart home, creative work and research"]
     O --> A
     A --> P & G & H & Q
-    Q --> T & L & M & F
+    Q --> L & M & F
+    Q -. deferred .-> T
     T & L & M & F --> U
     Q -. Verified evidence .-> I
     I -. Reusable knowledge .-> A
@@ -38,12 +39,8 @@ flowchart TB
 
 ## Release 2.0 integrations
 
-Scheduled inventory reaches GLPI and has populated the five managed computer records with native hardware and software relationships. Inventory coverage differs by platform. Centralized patch execution, mobile device enrollment, and production ticket routing are separate work. Endpoint Central was deferred pending suitable isolated Windows infrastructure.
+Four physical hosts participate in the operational release. The fifth asset remains in the original registry. Signed desktop policies, supervised maintenance, incident handling and scoped vulnerability assessments have acceptance evidence for the four-host group.
 
-The scheduler retains completed assignments and checks approved operations before dispatch. Qualified work can run through Temporal with bounded retries and duplicate prevention. Host-first deployment uses Ansible or a native adapter where a workflow binding still needs qualification.
+ARGUS is a separate virtual laboratory with a tested recovery snapshot. It has no production Kubernetes or Tailscale membership. Native vulnerability feed recovery remains an independent workstream.
 
-YARA passed benign positive and negative fixtures. Wazuh manager and agent components were tested in isolation, including alert correlation for a synthetic endpoint event. ARGUS is planned as an isolated Kali VM on ATHENA. Its QEMU runtime and offline snapshot tooling passed local validation. The guest was held at the checkpoint.
-
-OpenTubeX playback and private media access have bounded test evidence. Shared library migration and device pairing are tracked separately. Local GPU and creative tooling are available for selected workflows. MNEMOSYNE, HEPHAESTUS, DIONYSUS, THEMIS, and ORACLE remain planned capabilities.
-
-See the [December 7 checkpoint](checkpoints/2026-12-07-release-2.0.md) for the status of each capability and the [roadmap](roadmap.md) for HELIOS.
+[December 16 verification and milestone register](checkpoints/2026-12-16-release-2.0.md) · [Release roadmap](roadmap.md)

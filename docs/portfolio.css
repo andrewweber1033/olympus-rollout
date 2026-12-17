@@ -31,3 +31,10 @@ figure{margin:1.5rem 0 0}
 img{display:block;width:100%;height:auto;border:1px solid var(--stroke);border-radius:.75rem}
 figcaption{margin-top:.5rem}
 footer{border-block-end:0;border-block-start:1px solid var(--stroke);padding-block:1.5rem}
+
+.stats dd{font-variant-numeric:tabular-nums;color:var(--accent)}
+@media (max-width:680px){
+ .stats{grid-template-columns:1fr}
+ .stats div{flex-direction:row;align-items:center;justify-content:space-between;gap:.6rem}
+ .stats dd{font-size:1.45rem}
+}

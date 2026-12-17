@@ -1,5 +1,9 @@
 # Engineering evidence
 
+## December 16, 2026
+
+[Release 2.0 verification and all 13 milestones](checkpoints/2026-12-16-release-2.0.md) · 12/13 operational and 8/13 original. The original roadmap stands at 26/31. The checkpoint separates live tests from the isolated network rehearsal.
+
 ## December 7, 2026
 
 [Release 1.1 closeout and Release 2.0 checkpoint](checkpoints/2026-12-07-release-2.0.md)
