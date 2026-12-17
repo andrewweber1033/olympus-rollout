@@ -29,4 +29,4 @@ The review verified 18 earlier evidence hashes and 12 retained milestone receipt
 
 ## Next phase
 
-Release 2.1 covers integration, optimization and unified Govee notifications. Four hosts reached both controllers during testing. Physical light response and restoration of the previous lighting state still need verification on all four.
+Release 2.1 is active. Four computers reached the local AI sign-in page. All four desktop agents acknowledged a test and four inferred basement door transitions. Visible banners and signed-in conversation recovery still need verification.

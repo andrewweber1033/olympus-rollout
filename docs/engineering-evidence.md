@@ -28,3 +28,9 @@ Release 2.0 evidence includes five independently reviewed endpoint reports, 13 i
 | Herdr Core | A sandboxed ATHENA smoke test verified deterministic execution and exit reporting. |
 
 Worker evidence, operational checks, and production acceptance have separate criteria. See the [ASCENSION checkpoint](checkpoints/2026-11-29-ascension.md) and [sanitized examples](../examples/ascension).
+
+## Release 2.1 · Local intelligence and notifications
+
+On December 17, Brave displayed the sign-in form on four computers. Each gateway rejected invalid host headers and unauthenticated chat requests. A separate router test made the primary unavailable in isolation and verified a response from the secondary engine. Twelve operational queries selected the intended read-only tools. A prohibited change returned a refusal. These checks do not measure general model accuracy.
+
+All four desktop workers acknowledged four inferred contact events. Acknowledgment confirms native submission. Visible banners and the actual contact direction still require observation.

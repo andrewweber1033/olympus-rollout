@@ -50,3 +50,7 @@ ARGUS is a separate virtual laboratory with a tested recovery snapshot. It has n
 Authenticated event senders use a primary and standby controller over the private overlay. Local event queues, duplicate suppression and quiet hours limit repeated alerts. Device feedback and restoration are separate from transport delivery. Production VLANs are deferred.
 
 [Operational closure](checkpoints/2026-12-17-operational-closure.md)
+
+## Local AI access
+
+A loopback listener on each desktop forwards requests over the private overlay to a TLS gateway that verifies the household certificate chain. Open WebUI keeps account authentication enabled. LiteLLM routes inference to local hardware. A separate read-only operations model retrieves scoped observations and records receipts. Only deterministic background workers can start approved failed services within retry limits.
