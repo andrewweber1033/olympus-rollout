@@ -42,4 +42,8 @@ At the chat checkpoint, 20 of 54 working checks had passed (37.04%). Signed-in c
 
 ## December 17 · Endpoint and inference verification
 
-Release 2.1 is active. 22 of 54 working checks passed (40.74%). Four hosts passed independent signed endpoint policy checks. Compact inference improved from 9.78 to 21.58 median tokens per second across eight controlled generations at unchanged reported model size. Independent checks compared effective preferences against signed policies and recovery copies. Recovery work remains open pending a restore test of the infrastructure archive.
+At the endpoint checkpoint, 22 of 54 working checks had passed (40.74%). Four hosts passed independent signed endpoint policy checks. Compact inference improved from 9.78 to 21.58 median tokens per second across eight controlled generations at unchanged reported model size. Independent checks compared effective preferences against signed policies and recovery copies. Recovery work remains open pending a restore test of the infrastructure archive.
+
+## December 17 · Isolated restore
+
+Release 2.1 is active. 23 of 54 working checks passed (42.59%). Isolated restoration verified all 37 encrypted infrastructure archives and 296 file hashes. Two encrypted application databases passed integrity checks after recovery. The retention alert cleared. A disposable service exercised retry handling without interrupting live backups. Full system failover remains open.
