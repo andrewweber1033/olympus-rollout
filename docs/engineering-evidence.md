@@ -59,3 +59,9 @@ A supply-chain review blocked an unverified third-party service. The alternative
 ## December 17 · Automated correction and rollback
 
 Release 2.1 reached 26/54 (48.15%). A second computer checked the timer catalog before correction, after correction, after rollback and after reapplication. The two original digests matched and the two corrected digests matched. Five authenticated chat routes retrieved the previously missing entry. Scheduled job success alone earns no release credit.
+
+## December 17 · Continuous execution
+
+Four computers participated in the worker rollout. An inventory timeout exercised the retry path. The dependent alert check then ran successfully. The queue has 25 handlers for 28 open checks. Some handlers only collect evidence or enforce a hold. Release acceptance remains 26/54.
+
+An independent evaluator scored three local model routes. Native function calls failed the live-read benchmark. The best constrained selector reached 16/20 on reused scope cases. It remains outside autonomous administration.
