@@ -77,3 +77,9 @@ The original supervised Linux maintenance batch passed version and service check
 Release 2.1 carries two operating policies into future releases. Independent work proceeds within resource and approval limits, with bounded retries and persistent recovery. A successful worker run does not grant acceptance.
 
 Managed notifications are reserved for urgent incidents and door openings. Routine results remain available in reconciliation history. Isolated tests covered duplicate and cascading events, scoped maintenance, distinct physical events, escalation and mobile authorization. Live device receipt requires separate evidence.
+
+## Execution recovery and verification
+
+An independent deadline check now distinguishes a stalled worker from a normal wait for eligible work. Duplicate dispatch is locked out, abandoned work has a bounded recovery budget, and the queue reports changed artifacts separately from successful observations. A service restart or a green timer does not grant release credit.
+
+Two encrypted database restores passed integrity checks in isolation. A dependency review matched 136 timer bindings. A separate host scored 12 new read-only AI cases, including eight native tool receipts. These results do not establish production vulnerability coverage or complete end-user acceptance. The verified Release 2.1 total remains 31 of 54.
