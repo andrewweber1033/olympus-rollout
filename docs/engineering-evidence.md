@@ -34,3 +34,8 @@ Worker evidence, operational checks, and production acceptance have separate cri
 On December 17, Brave displayed the sign-in form on four computers. Each gateway rejected invalid host headers and unauthenticated chat requests. A separate router test made the primary unavailable in isolation and verified a response from the secondary engine. Twelve operational queries selected the intended read-only tools. A prohibited change returned a refusal. These checks do not measure general model accuracy.
 
 All four desktop workers acknowledged four inferred contact events. Acknowledgment confirms native submission. Visible banners and the actual contact direction still require observation.
+
+
+## December 17 · Operational chat
+
+Release 2.1 is active. 20 of 54 working checks passed (37.04%). Signed-in chat tests verified live read-only reporting, follow-up questions, conversation persistence and memory recall after opening a new chat. The fallback route passed. Native function calling and visible door alerts remain open. During the first test the model printed an internal tool request. The corrected route runs a fixed read-only collector and formats timestamped evidence. An isolated service rehearsal verified bounded recovery, refusal after a checksum mismatch and a retry cooldown. No production failure was induced.
