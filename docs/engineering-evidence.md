@@ -46,4 +46,8 @@ At the endpoint checkpoint, 22 of 54 working checks had passed (40.74%). Four ho
 
 ## December 17 · Isolated restore
 
-Release 2.1 is active. 23 of 54 working checks passed (42.59%). Isolated restoration verified all 37 encrypted infrastructure archives and 296 file hashes. Two encrypted application databases passed integrity checks after recovery. The retention alert cleared. A disposable service exercised retry handling without interrupting live backups. Full system failover remains open.
+The restore checkpoint reached 23 of 54 working checks (42.59%). Isolated restoration verified all 37 encrypted infrastructure archives and 296 file hashes. Two encrypted application databases passed integrity checks after recovery. The retention alert cleared. A disposable service exercised retry handling without interrupting live backups. Full system failover remains open.
+
+## December 17 · Security correlation and service monitoring
+
+Release 2.1 is active. 24 of 54 working checks passed (44.44%). Independent verification matched 331 native security events across four computers to the alert index and incident records. All 13 alert batches matched. An isolated HTTP service returned errors while its process stayed alive. The monitor detected the failure and the test incident closed after two valid responses. Private mobile notification delivery still requires device verification.
