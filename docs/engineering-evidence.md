@@ -69,3 +69,5 @@ An independent evaluator scored three local model routes. Native function calls 
 ## December 17 · Forwarding and recovery
 
 31 of 54 working checks passed (57.41%). Four fresh log markers matched independent readback after the collector restarted. An operational warning and its recovery reached the notification server. Two independent computers verified monitoring continuity and duplicate reduction. The dispatcher resumed two Mac assignments once each after an isolated worker termination. A separate production retry finished its dependent alert check.
+
+The original supervised Linux maintenance batch passed version and service checks. The subsequent rescan surfaced a new desktop update batch, which remains separate from the completed transaction.
