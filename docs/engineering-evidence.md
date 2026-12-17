@@ -83,3 +83,11 @@ Managed notifications are reserved for urgent incidents and door openings. Routi
 An independent deadline check now distinguishes a stalled worker from a normal wait for eligible work. Duplicate dispatch is locked out, abandoned work has a bounded recovery budget, and the queue reports changed artifacts separately from successful observations. A service restart or a green timer does not grant release credit.
 
 Two encrypted database restores passed integrity checks in isolation. A dependency review matched 136 timer bindings. A separate host scored 12 new read-only AI cases, including eight native tool receipts. These results do not establish production vulnerability coverage or complete end-user acceptance. The verified Release 2.1 total remains 31 of 54.
+
+## December 17, 2026 · Release 2.1
+
+Operational acceptance advanced from 31 to 35 of 54 checks (64.81%). Independent checks covered package reconciliation, advisory evidence consistency, concurrent resource balancing and recurring compatibility review. Production scanner coverage remains open.
+
+Playback alone never blocks maintenance. Evaluate each action against the actual service dependency. Run unrelated tasks under resource limits, including agent maintenance. Defer playback disruptions and keep reboot, storage, approval and rollback boundaries intact. Reevaluate deferred work on the existing schedule. Preserve critical-only delivery.
+
+Use input changes to trigger repeat validation. Preserve failures and suppress identical observation receipts. Worker health and repeated observations earn no release credit.
