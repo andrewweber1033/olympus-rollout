@@ -91,3 +91,9 @@ Operational acceptance advanced from 31 to 35 of 54 checks (64.81%). Independent
 Playback alone never blocks maintenance. Evaluate each action against the actual service dependency. Run unrelated tasks under resource limits, including agent maintenance. Defer playback disruptions and keep reboot, storage, approval and rollback boundaries intact. Reevaluate deferred work on the existing schedule. Preserve critical-only delivery.
 
 Use input changes to trigger repeat validation. Preserve failures and suppress identical observation receipts. Worker health and repeated observations earn no release credit.
+
+## December 17 · Recovery readiness
+
+Release 2.1 reached 36/54 (66.67%). Two independent workers reconciled evidence for 124 distinct encrypted archives. An isolated etcd restoration retained the original revision and key count. The AI backup now includes queue bindings and service indexes. Full production failover remains separate.
+
+The offline scanner configuration passed isolated parsing and the snapshot persisted after pod replacement. Production vulnerability assessment remains open. The existing scheduler checks local eligibility before contacting the provider and respects retry deadlines. Unchanged input no longer triggers repeat archive restores. No fallback model was promoted.
