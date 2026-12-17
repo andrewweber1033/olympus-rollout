@@ -65,3 +65,7 @@ Release 2.1 reached 26/54 (48.15%). A second computer checked the timer catalog 
 Four computers participated in the worker rollout. An inventory timeout exercised the retry path. The dependent alert check then ran successfully. The queue has 25 handlers for 28 open checks. Some handlers only collect evidence or enforce a hold. Release acceptance remains 26/54.
 
 An independent evaluator scored three local model routes. Native function calls failed the live-read benchmark. The best constrained selector reached 16/20 on reused scope cases. It remains outside autonomous administration.
+
+## December 17 · Forwarding and recovery
+
+31 of 54 working checks passed (57.41%). Four fresh log markers matched independent readback after the collector restarted. An operational warning and its recovery reached the notification server. Two independent computers verified monitoring continuity and duplicate reduction. The dispatcher resumed two Mac assignments once each after an isolated worker termination. A separate production retry finished its dependent alert check.
