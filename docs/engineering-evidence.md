@@ -1,5 +1,9 @@
 # Engineering evidence
 
+## December 17, 2026
+
+[Operational closure and Release 2.1](checkpoints/2026-12-17-operational-closure.md) · 30/30 combined. On December 17, the owner moved production VLAN implementation to a future hardware-dependent expansion. Four-host acceptance changed from 12/13 to 12/12. The accepted count stayed at twelve. No credit was awarded for the deferred work and no network cutover took place.
+
 ## December 16, 2026
 
 [Release 2.0 verification and all 13 milestones](checkpoints/2026-12-16-release-2.0.md) · 12/13 operational and 8/13 original. The original roadmap stands at 26/31. The checkpoint separates live tests from the isolated network rehearsal.

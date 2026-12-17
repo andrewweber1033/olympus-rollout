@@ -12,18 +12,21 @@ OLYMPUS is an enterprise-inspired private platform for application hosting, loca
 
 [Public portfolio](https://andrewweber1033.github.io/olympus-rollout/) · [Platform architecture](docs/architecture.md) · [Engineering evidence](docs/engineering-evidence.md) · [Release roadmap](docs/roadmap.md)
 
-## Release status
+## Release 2.0 closed · Release 2.1 active
 
-[December 16, 2026 checkpoint and milestone register](docs/checkpoints/2026-12-16-release-2.0.md)
-
-| Scope | Accepted | Completion |
+| Accepted scope | Milestones | Completion |
 | --- | ---: | ---: |
-| Release 2.0 · four operational hosts | **12/13** | **92.31%** |
-| Release 2.0 · original five hosts | 8/13 | 61.54% |
-| Release 1.1 · closed | 18/18 | 100% |
+| Release 1.1 | 18/18 | 100% |
+| Release 2.0 · four hosts | 12/12 | 100% |
+| Combined operational rollout | 30/30 | 100% |
+| Original five-host Release 2.0 | 8/13 | 61.54% |
 | Original roadmap | 26/31 | 83.87% |
 
-Final network implementation remains open. All 24 trusted paths passed. The other 37 cases passed in isolation and await production validation. Release 2.0-A is included in the figures above with 8/8 operational and 4/8 original milestones accepted.
+On December 17, the owner moved production VLAN implementation to a future hardware-dependent expansion. Four-host acceptance changed from 12/13 to 12/12. The accepted count stayed at twelve. No credit was awarded for the deferred work and no network cutover took place.
+
+Release 2.1 covers integration, optimization and unified Govee notifications. Four hosts reached both controllers during testing. Physical light response and restoration of the previous lighting state still need verification on all four.
+
+[December 17 closure](docs/checkpoints/2026-12-17-operational-closure.md) · [December 16 baseline](docs/checkpoints/2026-12-16-release-2.0.md)
 
 ## Platform at a glance
 

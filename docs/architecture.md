@@ -44,3 +44,9 @@ Four physical hosts participate in the operational release. The fifth asset rema
 ARGUS is a separate virtual laboratory with a tested recovery snapshot. It has no production Kubernetes or Tailscale membership. Native vulnerability feed recovery remains an independent workstream.
 
 [December 16 verification and milestone register](checkpoints/2026-12-16-release-2.0.md) · [Release roadmap](roadmap.md)
+
+## Release 2.1 notification architecture
+
+Authenticated event senders use a primary and standby controller over the private overlay. Local event queues, duplicate suppression and quiet hours limit repeated alerts. Device feedback and restoration are separate from transport delivery. Production VLANs are deferred.
+
+[Operational closure](checkpoints/2026-12-17-operational-closure.md)
