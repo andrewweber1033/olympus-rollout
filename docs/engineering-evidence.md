@@ -97,3 +97,9 @@ Use input changes to trigger repeat validation. Preserve failures and suppress i
 Release 2.1 reached 36/54 (66.67%). Two independent workers reconciled evidence for 124 distinct encrypted archives. An isolated etcd restoration retained the original revision and key count. The AI backup now includes queue bindings and service indexes. Full production failover remains separate.
 
 The offline scanner configuration passed isolated parsing and the snapshot persisted after pod replacement. Production vulnerability assessment remains open. The existing scheduler checks local eligibility before contacting the provider and respects retry deadlines. Unchanged input no longer triggers repeat archive restores. No fallback model was promoted.
+
+## Release 2.1 · December 17 evening reconciliation
+
+Acceptance remains 36/54 (66.67%). Six workstreams now track changes separately from recurring health checks. The queue reviews missing progress after 30 minutes and distinguishes dependencies from failed handlers. The inventory observation was decoupled from the isolated scanner lifecycle. Duplicate catalog dispatch was retired.
+
+A constrained read-only route completed eight tool reads on both test engines. Native calling failed the same cases. A larger model trial triggered a memory-limit restart and was stopped. A fresh read verified recovery on the smaller model. No promotion or production scanner credit was awarded.
