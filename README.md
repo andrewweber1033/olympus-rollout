@@ -24,7 +24,7 @@ OLYMPUS is an enterprise-inspired private platform for application hosting, loca
 
 On December 17, the owner moved production VLAN implementation to a future hardware-dependent expansion. Four-host acceptance changed from 12/13 to 12/12. The accepted count stayed at twelve. No credit was awarded for the deferred work and no network cutover took place.
 
-Release 2.1 remains open. **40 of 54 checks verified (74.07%).** Fourteen requirements remain, including security updates and recovery of a new encrypted snapshot.
+Release 2.1 remains open. **41 of 54 checks verified (75.93%).** Thirteen requirements remain, including the supervised update of a second computer.
 
 [Latest independent checks](docs/checkpoints/2026-12-19-release-2.1-follow-up.md)
 
