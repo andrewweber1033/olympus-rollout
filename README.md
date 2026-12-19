@@ -24,7 +24,9 @@ OLYMPUS is an enterprise-inspired private platform for application hosting, loca
 
 On December 17, the owner moved production VLAN implementation to a future hardware-dependent expansion. Four-host acceptance changed from 12/13 to 12/12. The accepted count stayed at twelve. No credit was awarded for the deferred work and no network cutover took place.
 
-Release 2.1 is active. 31 of 54 working checks passed (57.41%). A second computer verified automatic catalog correction, rollback and reapplication. Changed-package validation and scheduled intake reporting passed. Independent verification matched 331 native security events across four computers to the alert index and incident records. Isolated restoration verified all 37 encrypted infrastructure archives and 296 file hashes. Four hosts passed independent signed endpoint policy checks. Compact inference improved from 9.78 to 21.58 median tokens per second across eight controlled generations at unchanged reported model size. Signed-in chat tests verified live read-only reporting, follow-up questions, conversation persistence and memory recall after opening a new chat. The fallback route passed. Native function calling and visible door alerts remain open.
+Release 2.1 remains open. **35 of 54 checks passed (64.81%)** at the December 19 UTC audit. Service indexing and distributed execution passed. Three earlier passes were reopened for current patch compliance, security review and recovery validation. The earlier restoration evidence remains on record. Production acceptance and fully unattended operation are pending.
+
+[December 19 audit](docs/checkpoints/2026-12-19-release-2.1.md)
 
 [December 17 closure](docs/checkpoints/2026-12-17-operational-closure.md) · [December 16 baseline](docs/checkpoints/2026-12-16-release-2.0.md)
 
