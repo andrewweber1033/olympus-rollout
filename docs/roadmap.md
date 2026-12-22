@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | **1.1** | Foundational stability, engineering readiness, controlled recovery, and production acceptance | Closed December 7, 2026. All 18 in-scope milestones accepted. |
 | **2.0** | Distributed engineering, endpoint and service management, defensive operations, and approved application delivery | Closed December 17 at 12/12 operationally. Original scope 8/13. |
-| **2.1** | Integration, optimization and unified notifications | [44/53 verified, 9 open](checkpoints/2026-12-19-release-2.1-follow-up.md). Monitoring and integrations passed. A new archive awaits verification. |
+| **2.1** | Integration, optimization and unified notifications | [45/53 verified, 8 open](checkpoints/2026-12-19-release-2.1-follow-up.md). Monitoring and integrations passed. Archive recovery passed. |
 
 | **2.0-A** | Endpoint management, IT service management, deployment, and reporting | 8/8 operational and 4/8 original. Included in Release 2.0. |
 | **HELIOS** | Service desk, incident triage, and authorized remediation | GLPI foundation operational. Autonomous service management is planned after its foundations pass acceptance. |
